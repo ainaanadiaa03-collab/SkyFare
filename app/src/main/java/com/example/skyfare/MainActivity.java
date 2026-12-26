@@ -20,7 +20,7 @@ public class MainActivity extends AppCompatActivity {
     RadioButton business;
     TextView result;
     boolean info = false;
-    static final String URL = "https://example.org/";
+    static final String URL = "https://github.com/ainaanadiaa03-collab/SkyFare";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
