@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/aboutMain"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginBottom="16dp"
+    android:background="#F6F7EE"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/txtAboutTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:gravity="center"
+        android:text="About SkyFare"
+        android:textColor="#34463C"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txtAboutDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:gravity="center"
+        android:text="An excess baggage fee estimator for ICT602."
+        android:textColor="#34463C"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/txtDeveloperInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:gravity="start"
+        android:text="Developer: NUR AINA NADIA BINTI SUDIRMAN\n\nStudent ID: 2024687012\n\nGroup: D1CDCS2405B\n\nProgramme Code: CDCS240"
+        android:textColor="#34463C"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/txtCopyright"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:gravity="center"
+        android:text="Copyright © 2026 NUR AINA NADIA BINTI SUDIRMAN"
+        android:textColor="#34463C"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/txtProjectUrl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:gravity="center"
+        android:text="Project URL"
+        android:textColor="#588157"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#588157"
+        android:minHeight="48dp"
+        android:text="Back to Calculator"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+</LinearLayout>
